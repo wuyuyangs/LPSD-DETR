@@ -1,0 +1,9 @@
+# FloW-Img (Inland Water Surface Floating Waste Detection) Dataset Configuration
+# Bundled test split: ./test/FloW-Img (200 images, ready for out-of-the-box evaluation)
+# For full training, place the complete dataset under ./datasets/FloW-Img and set val: ../datasets/FloW-Img/val/images
+train: ../datasets/FloW-Img/train/images
+val: ../test/FloW-Img/images
+test: ../test/FloW-Img/images
+
+nc: 1
+names: ['bottle']

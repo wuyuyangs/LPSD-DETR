@@ -1,0 +1,9 @@
+# YRDG (Yellow River Floating Garbage Detection) Dataset Configuration
+# Bundled test split: ./test/YRDG (381 images, ready for out-of-the-box evaluation)
+# For full training, place the complete dataset under ./datasets/YRDG and set val: ../datasets/YRDG/images/val
+train: ../datasets/YRDG/images/train
+val: ../test/YRDG/images
+test: ../test/YRDG/images
+
+nc: 7
+names: ['plastic', 'paper', 'glass', 'metal', 'fabricfiber', 'nature', 'others']

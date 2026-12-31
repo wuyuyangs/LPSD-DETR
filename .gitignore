@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local datasets, caches & experiment outputs (bundled test/ split is tracked)
+datasets/
+runs/
+*.cache
+*.npy
+*.log
+*.onnx
+*.engine
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ignore temporary checkpoints but explicitly track official release weights
+*.pt
+*.pth
+!weights/lpsd_detr_yrdg.pt
+!weights/lpsd_detr_flow_img.pt
